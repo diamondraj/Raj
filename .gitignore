@@ -1,0 +1,17 @@
+# Local source art and previews
+*.svg.bak
+*.svg~
+preview.html
+.preview/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local configuration
+.env
+.env.*
+!.env.example
